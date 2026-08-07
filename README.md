@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Inato ⚡
 
-**Cloud Native Backend Engineer | Go & TypeScript**
+**Cloud Native Backend/Devops/Platform Engineer| Go & TypeScript**
 
 I design and build resilient, auto-scaling distributed systems. My engineering philosophy is simple: write fast, reliable core infrastructure in **Go**, and handle flexible, business-facing APIs with **TypeScript**. 
 
@@ -8,12 +8,11 @@ I focus on **Cloud Native architecture, Observability, and Infrastructure as Cod
 
 ### 🛠️ The Arsenal (Tech Stack)
 * **Core & Infrastructure:** Go, Docker, Kubernetes (K8s), Terraform
-* **Application & API Level:** TypeScript, Node.js
 * **Cloud & Data:** Google Cloud Platform (GCP), PostgreSQL, Kafka
 * **Foundation (Enterprise):** Java, Spring Boot (FinTech background)
 
 ### 🚀 Current Focus
-* 🏗️ Evolving **FinFlow** (a FinTech platform) from a Java monolith into a modern, event-driven microservices architecture using **Go** and **GCP**.
+* 🏗️ Evolving **FinFlow** (a FinTech platform) from a Java monolith into a modern, event-driven microservices architecture using **Go** and **AWS**.
 * ☁️ Deep diving into Kubernetes networking and CI/CD automation.
 
 ### 📫 Let's Connect
